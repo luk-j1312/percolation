@@ -1,0 +1,68 @@
+Programming Assignment 1: Percolation
+
+
+Answer these questions after you implement your solution.
+
+/* *****************************************************************************
+ *  What computer science and programming background do you have?
+ *  Check all that apply.
+ **************************************************************************** */
+ [x]  COS 126
+ [ ]  COS 217 
+ [ ]  COS 226 (started, but did not complete)
+ [ ]  ECE 115
+ [x]  AP Computer Science A
+ [ ]  AP Computer Science Principles 
+ [ ]  Passed COS placement exam
+ [ ]  Algorithms, Part I on Coursera
+ [ ]  Algorithms, Part II on Coursera
+ [ ]  Competed in programming contests
+
+
+/* *****************************************************************************
+ *  What Java programming environment are you using?
+ *  Check all that apply.
+ **************************************************************************** */
+ [ ]  macOS
+ [x]  Windows
+ [ ]  Linux
+ [x]  IntelliJ
+ [ ]  Eclipse
+ [ ]  Visual Studio
+ [ ]  Other (please specify) __________________________________
+
+
+/* *****************************************************************************
+ * What is your assessment of the assignment? Was it helpful? Was it fun?
+ * Give it a grade from 1 (bad) to 5 (good)
+ **************************************************************************** */
+
+I thought it was pretty fun, and I especially liked the MC sims because I did
+a lot of them in high school; I've always found it so satisfying to watch a
+theoretical value converge simply by repeated experiment, all run on my IDE.
+The hardest part was the beginning, figuring out to use a special top and
+bottom element in the UF to connect top and bottom rows to everything in 
+between. Often, I find the programming is not very challenging, but sorting
+through the assignment description (which can be long and convoluted) is
+pretty tricky. Basically, figuring out what it is I am supposed to do and how
+I am going to do it is harder than writing it in code. I'd give it a 4.
+
+/* *****************************************************************************
+ * How did you use AI to complete this assignment? Remember that AI isn't
+ * banned, it's only discouraged, so we won't penalize you in any way for
+ * any kind of AI usage.
+ **************************************************************************** */
+
+I didn't use AI, just https://algs4.cs.princeton.edu/ and 
+https://docs.oracle.com/ (for various APIs) and the booksite.
+
+/* *****************************************************************************
+ *  List any other comments here. Feel free to provide any feedback   
+ *  on how much you learned from doing the assignment, and whether    
+ *  you enjoyed doing it.                                             
+ **************************************************************************** */
+
+I enjoyed the assignment, but it didn't reinforce UF as much as I would've 
+expected. Still, though, it felt like a smooth transition back into Java after
+having taken 126. Conceptually, I can see how UF fits in well here, but the
+programming part with respect to it was fairly straightforward.
